@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="164" viewBox="0 0 720 164" role="img" aria-labelledby="title desc">
+  <title id="title">7osm — systems &amp; computation</title>
+  <desc id="desc">Animated projected Bloch sphere. GitHub member since 2020; timeline through 2026.</desc>
+  <style>
+    text {font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .motion {display:inline}
+    .still {display:none}
+    @media (prefers-reduced-motion: reduce) {.motion {display:none} .still {display:inline}}
+  </style>
+  <rect x=".5" y=".5" width="719" height="163" rx="13" fill="#0d1117" stroke="#30363d"/>
+  <g stroke="#69717b" fill="none" stroke-width=".85">
+    <circle cx="86" cy="78" r="45" stroke="#8b949e" stroke-width="1.2"/>
+    <ellipse cx="86" cy="78" rx="45" ry="13"/>
+    <ellipse cx="86" cy="78" rx="17" ry="45"/>
+    <ellipse cx="86" cy="78" rx="39" ry="45" transform="rotate(45 86 78)" opacity=".65"/>
+    <path d="M86 27V129" stroke-dasharray="2 4" opacity=".6"/>
+    <ellipse cx="86" cy="61.311" rx="41.243" ry="15.450" stroke="#e6edf3" stroke-dasharray="2 4" opacity=".65"/>
+  </g>
+  <g class="motion">
+    <line x1="86" y1="78" x2="127.243" y2="61.311" stroke="#e6edf3" stroke-width="1.25" opacity=".8">
+      <animate attributeName="x2" dur="9s" values="127.243;126.451;124.104;120.292;115.163;108.913;101.783;94.046;86.000;77.954;70.217;63.087;56.837;51.708;47.896;45.549;44.757;45.549;47.896;51.708;56.837;63.087;70.217;77.954;86.000;94.046;101.783;108.913;115.163;120.292;124.104;126.451;127.243" repeatCount="indefinite"/>
+      <animate attributeName="y2" dur="9s" values="61.311;64.325;67.223;69.894;72.235;74.157;75.585;76.464;76.761;76.464;75.585;74.157;72.235;69.894;67.223;64.325;61.311;58.297;55.398;52.727;50.386;48.465;47.037;46.158;45.861;46.158;47.037;48.465;50.386;52.727;55.398;58.297;61.311" repeatCount="indefinite"/>
+    </line>
+    <circle cx="127.243" cy="61.311" r="3.5" fill="#e6edf3">
+      <animate attributeName="cx" dur="9s" values="127.243;126.451;124.104;120.292;115.163;108.913;101.783;94.046;86.000;77.954;70.217;63.087;56.837;51.708;47.896;45.549;44.757;45.549;47.896;51.708;56.837;63.087;70.217;77.954;86.000;94.046;101.783;108.913;115.163;120.292;124.104;126.451;127.243" repeatCount="indefinite"/>
+      <animate attributeName="cy" dur="9s" values="61.311;64.325;67.223;69.894;72.235;74.157;75.585;76.464;76.761;76.464;75.585;74.157;72.235;69.894;67.223;64.325;61.311;58.297;55.398;52.727;50.386;48.465;47.037;46.158;45.861;46.158;47.037;48.465;50.386;52.727;55.398;58.297;61.311" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g class="still">
+    <line x1="86" y1="78" x2="127.243" y2="61.311" stroke="#e6edf3" stroke-width="1.25"/>
+    <circle cx="127.243" cy="61.311" r="3.5" fill="#e6edf3"/>
+  </g>
+  <circle cx="86" cy="78" r="2" fill="#8b949e"/>
+  <line x1="155" y1="31" x2="155" y2="133" stroke="#30363d"/>
+  <text x="182" y="63" font-size="38" font-weight="600" letter-spacing="-1.8" fill="#e6edf3">7osm<tspan fill="#8b949e">.</tspan></text>
+  <text x="184" y="87" font-size="13" fill="#8b949e">systems / cryptography / computation</text>
+  <g font-size="9" fill="#8b949e">
+    <line x1="184" y1="121" x2="666" y2="121" stroke="#30363d" stroke-width="1"/>
+    <circle cx="184.00" cy="121" r="3.1" fill="#e6edf3"/><text x="184.00" y="139" text-anchor="start">2020</text><circle cx="264.33" cy="121" r="2" fill="#69717b"/><text x="264.33" y="139" text-anchor="middle">2021</text><circle cx="344.67" cy="121" r="2" fill="#69717b"/><text x="344.67" y="139" text-anchor="middle">2022</text><circle cx="425.00" cy="121" r="2" fill="#69717b"/><text x="425.00" y="139" text-anchor="middle">2023</text><circle cx="505.33" cy="121" r="2" fill="#69717b"/><text x="505.33" y="139" text-anchor="middle">2024</text><circle cx="585.67" cy="121" r="2" fill="#69717b"/><text x="585.67" y="139" text-anchor="middle">2025</text><circle cx="666.00" cy="121" r="3.1" fill="#e6edf3"/><text x="666.00" y="139" text-anchor="end">2026</text>
+  </g>
+</svg>
