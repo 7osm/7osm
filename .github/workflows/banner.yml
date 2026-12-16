@@ -1,0 +1,35 @@
+name: Update profile banner
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 1 1 *'
+  push:
+    paths:
+      - 'scripts/generate.py'
+      - '.github/workflows/banner.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-banner
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render from real GitHub account metadata
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate.py
+      - name: Commit updated images only
+        run: |
+          git add assets/banner-dark.svg assets/banner-light.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile banner"
+          git push
