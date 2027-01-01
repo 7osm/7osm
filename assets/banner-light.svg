@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="164" viewBox="0 0 720 164" role="img" aria-labelledby="title desc">
   <title id="title">7osm — systems &amp; computation</title>
-  <desc id="desc">Animated projected Bloch sphere. GitHub member since 2020; timeline through 2026.</desc>
+  <desc id="desc">Animated projected Bloch sphere. GitHub member since 2020; timeline through 2027.</desc>
   <style>
     text {font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
     .motion {display:inline}
@@ -36,6 +36,6 @@
   <text x="184" y="87" font-size="13" fill="#57606a">systems / cryptography / computation</text>
   <g font-size="9" fill="#57606a">
     <line x1="184" y1="121" x2="666" y2="121" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="184.00" cy="121" r="3.1" fill="#1f2328"/><text x="184.00" y="139" text-anchor="start">2020</text><circle cx="264.33" cy="121" r="2" fill="#8c959f"/><text x="264.33" y="139" text-anchor="middle">2021</text><circle cx="344.67" cy="121" r="2" fill="#8c959f"/><text x="344.67" y="139" text-anchor="middle">2022</text><circle cx="425.00" cy="121" r="2" fill="#8c959f"/><text x="425.00" y="139" text-anchor="middle">2023</text><circle cx="505.33" cy="121" r="2" fill="#8c959f"/><text x="505.33" y="139" text-anchor="middle">2024</text><circle cx="585.67" cy="121" r="2" fill="#8c959f"/><text x="585.67" y="139" text-anchor="middle">2025</text><circle cx="666.00" cy="121" r="3.1" fill="#1f2328"/><text x="666.00" y="139" text-anchor="end">2026</text>
+    <circle cx="184.00" cy="121" r="3.1" fill="#1f2328"/><text x="184.00" y="139" text-anchor="start">2020</text><circle cx="252.86" cy="121" r="2" fill="#8c959f"/><text x="252.86" y="139" text-anchor="middle">2021</text><circle cx="321.71" cy="121" r="2" fill="#8c959f"/><text x="321.71" y="139" text-anchor="middle">2022</text><circle cx="390.57" cy="121" r="2" fill="#8c959f"/><text x="390.57" y="139" text-anchor="middle">2023</text><circle cx="459.43" cy="121" r="2" fill="#8c959f"/><text x="459.43" y="139" text-anchor="middle">2024</text><circle cx="528.29" cy="121" r="2" fill="#8c959f"/><text x="528.29" y="139" text-anchor="middle">2025</text><circle cx="597.14" cy="121" r="2" fill="#8c959f"/><text x="597.14" y="139" text-anchor="middle">2026</text><circle cx="666.00" cy="121" r="3.1" fill="#1f2328"/><text x="666.00" y="139" text-anchor="end">2027</text>
   </g>
 </svg>
